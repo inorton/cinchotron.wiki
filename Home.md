@@ -15,8 +15,8 @@ I've been a great follower of the UNIX philosophy of "a tool for one job done we
 I want Cynchotron to provide several no-frills well-defined reliable cross-platform tools:
 
 * Agent
-** The thing that gets your 'slave' machines to run your builds or tests, tidies up and sends results and artifacts to the right places
+    * The thing that gets your 'slave' machines to run your builds or tests, tidies up and sends results and artifacts to the right places
 * Server
-** Control the agents, configure jobs and the storage service
+    * Control the agents, configure jobs and the storage service
 * Storage
-** The place that sorts out keeping things, discarding old things and perhaps sends artifacts to other places (like artifactory maybe)
+    * The place that sorts out keeping things, discarding old things and perhaps sends artifacts to other places (like artifactory maybe)
