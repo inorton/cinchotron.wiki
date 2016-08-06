@@ -4,7 +4,7 @@ The agent is a process that will actually do most of the hard work, it provides 
 
 Most other CI systems have a similar sort of thing, jenkins has a jar file it runs on slaves that recieves commands from the master. The Cynchotron Agent is quite similar in this respect.
 
-## The Agent Protocol
+## The Agent's Job
 
 All communications with the agent will be via synchronous JSON messages, these will be submitted via HTTP POST requests.  The agent will support HTTP and HTTPS (including client authentication) but initially we will concentrate on plain un-authenticated HTTP.
 
