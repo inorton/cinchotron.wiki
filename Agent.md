@@ -19,3 +19,5 @@ The agent's main responsibilities are these:
 * Run a process for your CI jobs
 * Capture logs and upload them for storage
 * Run health/admin processes (disk space checks, reboot, updates, cleanups)
+
+What and when each of the indivual jobs that are run, and what logs are kept are defined by "Jobs" from the server.
